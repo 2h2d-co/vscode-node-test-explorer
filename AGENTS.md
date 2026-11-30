@@ -6,6 +6,9 @@ vscode-node-tests is a VS Code Test Explorer extension for modern ESM `node:test
 
 - Format commit messages according to [Conventional Commits](https://www.conventionalcommits.org/).
 - Maintain `CHANGELOG.md` using the [Keep a Changelog](https://keepachangelog.com/) style.
+- Keep `@types/vscode` at its newest release outside the seven-day release-age window, and raise
+  `engines.vscode` to the same version with it (Kaan, 2026-11-30). `vsce` rejects types newer than
+  the engines minimum, so routine maintenance raises the minimum supported VS Code version.
 - Run `mise run check` before committing meaningful code changes. It runs `hk check --all --check`, `pnpm test`, and `pnpm audit`.
 - Add changelog entries for changes whose commit would be `feat:` or `fix:`; keep entries under `Unreleased` until a release is made.
 - Create releases from clean, synchronized `main` with:
