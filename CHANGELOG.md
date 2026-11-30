@@ -6,7 +6,7 @@ All notable changes to this extension are documented here.
 
 ### Changed
 
-- Raise the minimum supported VS Code version from 1.134 to 1.138.
+- Raise the minimum supported VS Code version from 1.134 to 1.146.
 - Package and publish VSIX files with `@vscode/vsce` 4.0.0.
 - Update the ast-grep runtime used for test discovery.
 
