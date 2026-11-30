@@ -9,10 +9,10 @@ hk = { version = "2.13.0", workflow = "release.yml", postinstall = "hk install -
 betterleaks = "1.10.1"
 cocogitto = "7.0.0"
 jactionlint = "2.6.0"
-zizmor = "1.32.0"
+zizmor = "1.33.1"
 node = "22.23.5"
-npm = "11.21.2"
-pnpm = "12.21.0"
+npm = "11.21.3"
+pnpm = "12.23.0"
 
 [tasks.check]
 description = "Run all non-writing project checks"
