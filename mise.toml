@@ -5,7 +5,7 @@ locked = true
 minimum_release_age = "7d"
 
 [tools]
-hk = { version = "2.13.0", workflow = "release.yml", postinstall = "hk install --mise" }
+hk = { version = "2.14.0", workflow = "release.yml", postinstall = "hk install --mise" }
 betterleaks = "1.10.1"
 cocogitto = "7.0.0"
 jactionlint = "2.6.0"
