@@ -3,7 +3,7 @@ allowBuilds:
 
 minimumReleaseAge: 10080
 overrides:
-  minimatch: 11.0.4
+  minimatch: 11.0.9
 minimumReleaseAgeExclude:
   - "@2h2d/*"
 trustPolicy: no-downgrade
