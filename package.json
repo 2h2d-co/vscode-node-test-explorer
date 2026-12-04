@@ -46,7 +46,7 @@
     "@ast-grep/napi": "0.51.3"
   },
   "devDependencies": {
-    "@2h2d/oxlint-config": "0.1.6",
+    "@2h2d/oxlint-config": "0.1.7",
     "@2h2d/ts-config": "0.0.1",
     "@types/node": "22.20.7",
     "@types/vscode": "1.146.0",

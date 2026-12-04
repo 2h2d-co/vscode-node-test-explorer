@@ -193,8 +193,8 @@ importers:
         version: 0.51.3
     devDependencies:
       '@2h2d/oxlint-config':
-        specifier: 0.1.6
-        version: 0.1.6(oxlint-tsgolint@7.0.2009)(oxlint@1.95.0(oxlint-tsgolint@7.0.2009))
+        specifier: 0.1.7
+        version: 0.1.7(oxlint-tsgolint@7.0.2009)(oxlint@1.95.0(oxlint-tsgolint@7.0.2009))
       '@2h2d/ts-config':
         specifier: 0.0.1
         version: 0.0.1(typescript@7.0.2)
@@ -222,8 +222,8 @@ importers:
 
 packages:
 
-  '@2h2d/oxlint-config@0.1.6':
-    resolution: {integrity: sha512-P2uCJZChGEi+wfDy0JRjPgGu9h+pyapfWkm/N3PfNgsrsO95+Tli+4jJqTLBA8dBbYlcYwQEOt8Hm5BYqhUHxg==}
+  '@2h2d/oxlint-config@0.1.7':
+    resolution: {integrity: sha512-lOhzd+qUbMJ2tzs3HMuEmFg0fqay1NskmDyEQ/M6ymtZSRev1yWggei/d8meva5OJUMj8NSzeWolfLram4Ot5w==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       oxlint: 1.95.0
@@ -1325,7 +1325,7 @@ packages:
 
 snapshots:
 
-  '@2h2d/oxlint-config@0.1.6(oxlint-tsgolint@7.0.2009)(oxlint@1.95.0(oxlint-tsgolint@7.0.2009))':
+  '@2h2d/oxlint-config@0.1.7(oxlint-tsgolint@7.0.2009)(oxlint@1.95.0(oxlint-tsgolint@7.0.2009))':
     dependencies:
       '@oxlint/plugins': 1.95.0
       oxlint: 1.95.0(oxlint-tsgolint@7.0.2009)
