@@ -12,7 +12,7 @@ jactionlint = "2.6.0"
 zizmor = "1.33.1"
 node = "22.23.5"
 npm = "11.21.3"
-pnpm = "12.23.0"
+pnpm = "12.24.0"
 
 [tasks.check]
 description = "Run all non-writing project checks"

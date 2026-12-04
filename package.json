@@ -85,7 +85,7 @@
   "engines": {
     "vscode": "^1.146.0"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.24.0",
   "capabilities": {
     "untrustedWorkspaces": {
       "supported": "limited",
