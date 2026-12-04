@@ -3,9 +3,10 @@ allowBuilds:
 
 minimumReleaseAge: 10080
 overrides:
-  minimatch: 11.0.9
+  minimatch: 11.0.10
 minimumReleaseAgeExclude:
   - "@2h2d/*"
+  - minimatch@11.0.10
 trustPolicy: no-downgrade
 trustPolicyExclude:
   - undici-types@6.21.0
