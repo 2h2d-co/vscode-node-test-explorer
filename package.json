@@ -52,7 +52,7 @@
     "@types/vscode": "1.146.0",
     "@vscode/vsce": "4.1.1",
     "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2"
   },
