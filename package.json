@@ -46,13 +46,13 @@
     "@ast-grep/napi": "0.51.3"
   },
   "devDependencies": {
-    "@2h2d/oxlint-config": "0.1.7",
+    "@2h2d/oxlint-config": "0.1.8",
     "@2h2d/ts-config": "0.0.1",
     "@types/node": "22.20.7",
     "@types/vscode": "1.146.0",
     "@vscode/vsce": "4.1.1",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2"
   },
@@ -85,7 +85,7 @@
   "engines": {
     "vscode": "^1.146.0"
   },
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.25.1",
   "capabilities": {
     "untrustedWorkspaces": {
       "supported": "limited",
