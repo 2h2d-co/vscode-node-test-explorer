@@ -335,15 +335,15 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22.24.0"
+          node-version: "24.24.0"
           package-manager-cache: false
 
       - name: Install locked publishing client
         shell: bash
         run: |
           set -euo pipefail
-          test "$(node --version)" = v22.24.0
-          test "$(npm --version)" = 10.9.9
+          test "$(node --version)" = v24.24.0
+          test "$(npm --version)" = 11.21.3
           corepack enable pnpm
           test "$(corepack pnpm@12.30.1 --version)" = 12.30.1
           corepack pnpm@12.30.1 --dir publishing-client install --frozen-lockfile --ignore-scripts
